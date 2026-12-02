@@ -18,8 +18,8 @@ I'm Rio, an independent developer passionate about building innovative solutions
 ### Github Statistic
 <p>
 <a href="https://github.com/srios000">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=srios000&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=srios000&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/?username=srios000&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=srios000%27s+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anuraghazra&langs_count=4&theme=calm"/>
 </a>
 </p>
 
